@@ -1,0 +1,1 @@
+Klicke in der Kopfzeile auf _Meine Kurse_, dann auf _Kurs erstellen_
