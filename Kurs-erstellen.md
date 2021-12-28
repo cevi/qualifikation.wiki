@@ -6,7 +6,7 @@ Wähle als nächstes den Kurstyp: J+S-Leiter 1 (LK, GLK3) / J+S-Leiter 2 (Lagerl
 
 Wähle als nächstes die Organisation aus.
 
-Für den Import aus der CeviDB benötigst du die Kurs-ID. Diese findest du in der vollständigen URL in der Adressleiste deines Browsers.<br>Zum Beispiel https://db.cevi.ch/groups/2/events/**1789**<br>
+Für den Import aus der CeviDB benötigst du die Kurs-ID. Diese findest du in der vollständigen URL in der Adressleiste deines Browsers.<br>Zum Beispiel https://db.cevi.ch/groups/2/events/**1789** <br>
 Der fett markierte Teil ist die Kurs-ID. Diese überträgst du ins entsprechende Feld.
 
 ![Kurs erstellen](https://github.com/cevi/qualifikation/blob/master/wiki/kurs_erstellen.jpg)
