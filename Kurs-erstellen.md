@@ -10,3 +10,6 @@ Für den Import aus der CeviDB benötigst du die Kurs-ID. Diese findest du in de
 Die Nummer am Schluss ist die Kurs-ID. Diese überträgst du ins entsprechende Feld.
 
 <img src="https://github.com/cevi/qualifikation/blob/master/wiki/kurs_erstellen.jpg" height="300" />
+
+Klicke nun auf "Kurs erstellen".
+
