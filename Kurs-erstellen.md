@@ -9,5 +9,4 @@ Wähle als nächstes die Organisation aus.
 Für den Import aus der CeviDB benötigst du die Kurs-ID. Diese findest du in der vollständigen URL in der Adressleiste deines Browsers.<br>Zum Beispiel https://db.cevi.ch/groups/2/events/1789 <br>
 Die Nummer am Schluss ist die Kurs-ID. Diese überträgst du ins entsprechende Feld.
 
-![Kurs erstellen](https://github.com/cevi/qualifikation/blob/master/wiki/kurs_erstellen.jpg)
-<img src="https://github.com/cevi/qualifikation/blob/master/wiki/kurs_erstellen.jpg" height="200" />
+<img src="https://github.com/cevi/qualifikation/blob/master/wiki/kurs_erstellen.jpg" height="300" />
