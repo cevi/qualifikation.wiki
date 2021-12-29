@@ -14,5 +14,5 @@ Die Nummer am Schluss ist die Kurs-ID. Diese überträgst du ins entsprechende F
 Klicke nun auf "Kurs erstellen".
 
 Du solltest nun in der Menüleiste oben deine Kursbezeichnung sehen, somit hat das Erstellen des Kurses funktioniert.
-<img src="https://github.com/cevi/qualifikation/blob/master/wiki/kurs_erstellet_header.jpg" height="150" />
+<img src="https://github.com/cevi/qualifikation/blob/master/wiki/kurs_erstellt_header.jpg" height="150" />
 
