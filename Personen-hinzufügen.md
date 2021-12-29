@@ -9,5 +9,10 @@ Um Personen deinem Kurs hinzuzufügen, hast du drei Möglichkeiten:
 * Alle Personen einzeln erstellen
 
 **Import aus CeviDB**
-Klicke auf den Button "Personen aus CeviDB importieren".
+
+Klicke auf den Button "Personen aus CeviDB importieren".<br>
+Wichtig: du musst dem Kurs einen RV und die Kurs-ID zugewiesen haben. Ändere dies ggf. unter "Kurs".<br>
+Die Benutzernamen werden automatisch nach dem Muster _ceviname@abt_ erstellt, das Passwort wird gleich wie der Benutzername (TN sollen dieses ändern!).
+
+Um den Import zu starten, gib deine CeviDB-Logindaten ein. Diese werden **nicht** gespeichert, du musst sie also bei einem weiteren Import wieder eingeben.
 
