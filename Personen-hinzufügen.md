@@ -16,4 +16,4 @@ Die Benutzernamen werden automatisch nach dem Muster _ceviname@abt_ erstellt, da
 
 Um den Import zu starten, gib deine CeviDB-Logindaten ein. Diese werden **nicht** gespeichert, du musst sie also bei einem weiteren Import wieder eingeben.
 
-![Formular](https://github.com/cevi/qualifikation/blob/master/wiki/importdbform.jpg)
+<img src="https://github.com/cevi/qualifikation/blob/master/wiki/importdbform.jpg" height="400" />
