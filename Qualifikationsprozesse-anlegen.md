@@ -7,3 +7,7 @@ Ausgehend von der Hauptansicht nach dem Login ins Quali-Tool, klicke oben auf "D
 Wie du auf dem Dashboard sehen kannst, wurden noch keine Qualifikationsprozesse angelegt.<br>
 Klicke links im Menü auf "Qualifikationen".<br>
 <img src="https://raw.githubusercontent.com/cevi/qualifikation/master/wiki/qualiprozess_02.png" height="300" /><br>
+<br>
+Klicke nun auf "Qualifikationen erstellen" und bestätige mit Ja.<br>
+Wenn noch weitere Teilnehmende dazukommen, kannst du diesen Vorgang einfach nochmal durchführen.<br>
+<img src="https://raw.githubusercontent.com/cevi/qualifikation/master/wiki/qualiprozess_03.png" height="300" /><br>
