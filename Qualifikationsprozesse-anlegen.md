@@ -5,5 +5,5 @@ Ausgehend von der Hauptansicht nach dem Login ins Quali-Tool, klicke oben auf "D
 <br>
 <br>
 Wie du auf dem Dashboard sehen kannst, wurden noch keine Qualifikationsprozesse angelegt.<br>
-Klicke links im Menü auf "Qualifikationen".
-<img src="https://raw.githubusercontent.com/cevi/qualifikation/master/wiki/qualiprozess_02.png" height="150" /><br>
+Klicke links im Menü auf "Qualifikationen".<br>
+<img src="https://raw.githubusercontent.com/cevi/qualifikation/master/wiki/qualiprozess_02.png" height="300" /><br>
