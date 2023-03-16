@@ -5,4 +5,4 @@ Durch das Erstellen der Qualifikationsprozesse ist automatisch die 1. Selbsteins
 Durch Klick auf "1. Selbsteinschätzung" wird das Eingabeformular geöffnet (bekannt aus dem Quali-Dokument der LKBs).<br>
 Die blau hinterlegten Kompetenzen sind für die Schlüsselkompetenzen für jeweilige Ausbildungsstufe (LK, LLM, Experte).<br>
 <br>
-<img src="https://raw.githubusercontent.com/cevi/qualifikation/master/wiki/qualiprozess_06.png" height="300" /><br>
+<img src="https://raw.githubusercontent.com/cevi/qualifikation/master/wiki/qualiprozess_06.png" width="100%" /><br>
